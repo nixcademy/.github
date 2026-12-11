@@ -38,6 +38,7 @@
 
 ## Latest blog posts
 
+
 - [The New Default Nix Flake Template Explained](https://nixcademy.com/posts/new-default-nix-flake-template/)
 - [2.5x Faster x86_64 Linux Builds on macOS with Rosetta](https://nixcademy.com/posts/rosetta-linux-builder-macos/)
 - [Don&#39;t Let Flakes Pin You Down: Unlocking Better Inputs](https://nixcademy.com/posts/dont-let-flakes-pin-you-down-unlocking-better-inputs-with-nixtamal/)
